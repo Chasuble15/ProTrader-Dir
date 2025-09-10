@@ -1,9 +1,0 @@
-[submodule "ProTrader-Agent"]
-	path = ProTrader-Agent
-	url = https://github.com/Chasuble15/ProTrader-Agent.git
-[submodule "ProTrader-UI"]
-	path = ProTrader-UI
-	url = https://github.com/Chasuble15/ProTrader-UI.git
-[submodule "ProTrader-Server"]
-	path = ProTrader-Server
-	url = https://github.com/Chasuble15/ProTrader-Server.git
